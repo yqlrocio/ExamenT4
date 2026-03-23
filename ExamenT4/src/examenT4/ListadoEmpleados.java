@@ -137,7 +137,7 @@ public class ListadoEmpleados {
 		 * @return La propia lista con dichos empleados
 		 */
 		ArrayList <Empleado> listarEmpleadoPremium(){
-			//Si un vehiculo de la listaVehiculos tiene un porcentaje mayor al 12%, se anadira a la listaVehiculosPremium
+			//Si un vehiculo de la listaVehiculos tiene un porcentaje mayor al 15%, se anadira a la listaVehiculosPremium
 				for (Empleado empleado : listaEmpleado) {
 					if (empleado.getPorcentajeBonificacion() > 0.15) {
 						listaEmpleadoPremium.add(empleado);
