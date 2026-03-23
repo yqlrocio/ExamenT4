@@ -27,6 +27,9 @@ public class MainEmpleado {
 		//La horas extras realizadas
 		double horasExtrasRealizadas;
 		
+		// Precio horas extras
+		double precioHoraExtra;
+		
 		//El usuario tendra que elegir una de las opciones del menú
 		do {
 			opcionesMenu();
@@ -109,7 +112,7 @@ public class MainEmpleado {
 				System.out.println("Introduzca el precio por horas extras: ");
 				precioHoraExtra = sc.nextDouble();
 				
-				modificarPrecioSeguro(precioHoraExtra);
+				modificarPrecioHoraExtra(precioHoraExtra);
 				
 				System.out.println("Se ha modificado el precio por horas extras correctamente");
 			}
@@ -194,7 +197,7 @@ public class MainEmpleado {
 		if (empleado.listarEmpleadoPremium().isEmpty()) {
 			System.out.println("La lista con los vehiculos cuyo porcentaje de recargo es mayor al 12% esta vacia");
 		} else {
-			System.out.println(empleado.listarEmpleadoPremium());
+			System.out.println(empleado.listaEmpleadoPremium());
 		}
 	}
 
