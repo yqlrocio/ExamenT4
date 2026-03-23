@@ -85,7 +85,7 @@ public class MainEmpleado {
 				System.out.println("Introduzca las horas extras realizadas: ");
 				horasExtrasRealizadas = sc.nextDouble();
 				
-				if (empleado.modificarHorasExtrasRealizadas(dni, horasExtrasRealizadas)) {
+				if (empleado.modificarHorasExtrasRealizadas(dni, horasExtrasRealizadas)) { // Falta por crear el método
 					System.out.println("Las horas extras se han modificado correctamente");
 				} else {
 					System.out.println("No se han podido modificar las horas extras porque el empleado no existe en la lista");
@@ -197,7 +197,7 @@ public class MainEmpleado {
 		if (empleado.listarEmpleadoPremium().isEmpty()) {
 			System.out.println("La lista con los vehiculos cuyo porcentaje de recargo es mayor al 12% esta vacia");
 		} else {
-			System.out.println(empleado.listaEmpleadoPremium());
+			System.out.println(empleado.listarEmpleadoPremium());
 		}
 	}
 
